@@ -7,6 +7,7 @@ fun main(args: Array<String>) {
             .toList()
     }
 
+
     words.groupingBy { it }
         .eachCount()
         .entries
